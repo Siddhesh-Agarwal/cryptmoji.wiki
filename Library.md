@@ -1,4 +1,3 @@
-# Library
 
 Cryptmoji can be imported into your Python code for encoding and decoding purposes.
 
