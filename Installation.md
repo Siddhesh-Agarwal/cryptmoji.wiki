@@ -11,15 +11,3 @@ Using poetry:
 ```sh
 poetry add cryptmoji
 ```
-
-## For CLI Tool
-
-Using Pip:
-```sh
-pip install cryptmoji[cli]
-```
-
-Using poetry:
-```sh
-poetry add cryptmoji[cli]
-```
